@@ -1,0 +1,20 @@
+# APKTool binary (downloaded by setup.sh)
+apktool.jar
+
+# Original APK (large binary)
+apk/*.apk
+
+# APKTool output
+output/
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
